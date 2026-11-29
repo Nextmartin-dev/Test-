@@ -1,16 +1,17 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { ArrowUpRight, CheckCircle2, Pause, Play, Volume2, VolumeX } from 'lucide-react';
-import { COMPANY_DETAILS, EXTERNAL_VIDEO_URLS, isConfiguredExternalMediaUrl } from '../data/sustechsData';
+import { ArrowUpRight, CheckCircle2, Pause, Play } from 'lucide-react';
+import { COMPANY_DETAILS } from '../data/sustechsData';
 
 interface HeroProps {
   onOpenConsultation: () => void;
 }
 
+const HERO_SHOWROOM_VIDEO_SRC = '/assets/aistudio/showroom_hero_tour.mp4';
+
 export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
-  const hasShowroomVideo = isConfiguredExternalMediaUrl(EXTERNAL_VIDEO_URLS.showroomTour);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isPlaying, setIsPlaying] = useState(hasShowroomVideo);
-  const [isMuted, setIsMuted] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [videoError, setVideoError] = useState(false);
   const [scrollY, setScrollY] = useState(0);
 
   // Smooth scroll position tracking with requestAnimationFrame
@@ -33,12 +34,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
   // Ensure autoplay starts cleanly across browsers
   useEffect(() => {
     const video = videoRef.current;
-    if (!video) return;
+    if (!video || videoError) return;
     video.muted = true;
     video.play().catch(() => {
       setIsPlaying(false);
     });
-  }, []);
+  }, [videoError]);
 
   const togglePlay = () => {
     const video = videoRef.current;
@@ -49,14 +50,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
       video.pause();
       setIsPlaying(false);
     }
-  };
-
-  const toggleMute = () => {
-    const video = videoRef.current;
-    if (!video) return;
-    const nextMuted = !isMuted;
-    video.muted = nextMuted;
-    setIsMuted(nextMuted);
   };
 
   // Calculate scroll-based opacity: smoothly fades from 1.0 at top down to 0 at ~400px scroll
@@ -70,24 +63,24 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
   return (
     <section className="relative isolate min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-20 lg:pt-32 lg:pb-24 bg-white">
       {/* 
-        Sustechs Poole Showroom Media Layer:
-        Streams external showroom video once configured in EXTERNAL_VIDEO_URLS.showroomTour,
-        falling back cleanly to the WebP storefront image while external URL is pending.
+        Sustechs Poole Showroom Video Background:
+        Web-optimised H.264 MP4 tour of the Poole showroom with WebP fallback.
       */}
       <div className="absolute inset-0 z-0 overflow-hidden select-none pointer-events-none bg-white">
-        {hasShowroomVideo ? (
+        {!videoError ? (
           <video
             ref={videoRef}
             autoPlay
             loop
-            muted={isMuted}
+            muted
             playsInline
             preload="auto"
             poster="/assets/aistudio/SusTechS_841fafa9.webp"
+            onError={() => setVideoError(true)}
             aria-label="Sustechs Poole Centre of Excellence renewable energy showroom video tour"
-            className="h-full w-full object-cover object-[50%_58%] transition-all duration-500"
+            className="h-full w-full object-cover object-[50%_55%] transition-all duration-500"
           >
-            <source src={EXTERNAL_VIDEO_URLS.showroomTour} type="video/mp4" />
+            <source src={HERO_SHOWROOM_VIDEO_SRC} type="video/mp4" />
           </video>
         ) : (
           <img
@@ -126,8 +119,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
         aria-hidden="true"
       />
 
-      {/* Showroom Video Controls (Bottom-Right, shown only when video is configured) */}
-      {hasShowroomVideo && (
+      {/* Showroom Video Controls (Bottom-Right) */}
+      {!videoError && (
         <div className="absolute bottom-6 right-6 z-30 flex flex-wrap items-center gap-2 rounded-2xl bg-white/92 backdrop-blur-md px-4 py-2.5 border border-slate-200 text-xs text-slate-700 shadow-lg shadow-slate-900/10">
           <div className="pr-3 border-r border-slate-200 hidden sm:block">
             <div className="font-semibold text-[11px] text-slate-900 tracking-tight">
@@ -153,26 +146,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
               <>
                 <Play className="h-3.5 w-3.5 text-lime-700" />
                 <span className="text-[11px] font-medium">Play</span>
-              </>
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={toggleMute}
-            className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 transition-colors cursor-pointer whitespace-nowrap"
-            title={isMuted ? 'Unmute video audio' : 'Mute video audio'}
-            aria-label={isMuted ? 'Unmute video audio' : 'Mute video audio'}
-          >
-            {isMuted ? (
-              <>
-                <VolumeX className="h-3.5 w-3.5 text-slate-500" />
-                <span className="text-[11px] font-medium">Muted</span>
-              </>
-            ) : (
-              <>
-                <Volume2 className="h-3.5 w-3.5 text-lime-700" />
-                <span className="text-[11px] font-medium">Sound On</span>
               </>
             )}
           </button>

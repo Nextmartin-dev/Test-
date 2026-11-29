@@ -104,6 +104,19 @@ export default function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
+  useEffect(() => {
+    const canonicalPath = PAGE_TO_PATH[currentPage] || '/';
+    const canonicalUrl = `https://sustechs.co.uk${canonicalPath}`;
+    const canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (canonicalLink) {
+      canonicalLink.href = canonicalUrl;
+    }
+    const ogUrlMeta = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+    if (ogUrlMeta) {
+      ogUrlMeta.content = canonicalUrl;
+    }
+  }, [currentPage]);
+
   const handleNavigate = (page: PageId) => {
     const targetPath = PAGE_TO_PATH[page];
     if (window.location.pathname !== targetPath) {
