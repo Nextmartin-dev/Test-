@@ -166,25 +166,29 @@ const BRAND_PARTNERS: BrandPartner[] = [
   },
   {
     name: 'Lewden',
-    glowRgba: 'rgba(0, 75, 147, 0.42)',
+    glowRgba: 'rgba(0, 70, 145, 0.45)',
     renderBrandLockup: () => (
-      <div className="flex items-center gap-2">
-        <svg viewBox="0 0 28 28" className="h-6 w-6 shrink-0" fill="none" aria-hidden="true">
-          <path
-            d="M14 4L22.5 7.8V14.5C22.5 19.3 18.8 22.8 14 24.2C9.2 22.8 5.5 19.3 5.5 14.5V7.8L14 4Z"
-            fill="#004B93"
-          />
-          <path
-            d="M11 9.5V18H17.5"
-            stroke="#FFFFFF"
-            strokeWidth="2.3"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
+      <div className="flex items-center" aria-label="Lewden">
+        <svg viewBox="0 0 88 100" className="h-11 w-auto shrink-0 rounded-[2px]" fill="none" aria-hidden="true">
+          <rect width="88" height="100" rx="2" fill="#004691" />
+          {/* Top half of split white diamond */}
+          <path d="M17 39L44 7L71 39H62.8L44 16.5L25.2 39H17Z" fill="#FFFFFF" />
+          {/* Bold white LEWDEN wordmark across the split */}
+          <text
+            x="44"
+            y="55.5"
+            textAnchor="middle"
+            fill="#FFFFFF"
+            fontFamily="Inter, system-ui, -apple-system, sans-serif"
+            fontWeight="900"
+            fontSize="16.5"
+            letterSpacing="0.8"
+          >
+            LEWDEN
+          </text>
+          {/* Bottom half of split white diamond */}
+          <path d="M17 61L44 93L71 61H62.8L44 83.5L25.2 61H17Z" fill="#FFFFFF" />
         </svg>
-        <span className="font-display text-base sm:text-lg font-extrabold tracking-wider text-[#004B93]">
-          LEWDEN
-        </span>
       </div>
     ),
   },
