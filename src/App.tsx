@@ -6,6 +6,7 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { BrandMarquee } from './components/BrandMarquee';
 import { TrustBar } from './components/TrustBar';
 import { HomeOverview } from './components/HomeOverview';
 import { TestimonialsSection } from './components/TestimonialsSection';
@@ -16,6 +17,7 @@ import { AboutUsSection } from './components/AboutUsSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { ConsultationModal } from './components/ConsultationModal';
+import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { PageId, SolutionSlug } from './types';
 
 const PATH_TO_PAGE: Record<string, PageId> = {
@@ -142,6 +144,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-lime-300 selection:text-slate-950">
+      <ScrollProgressBar currentPage={currentPage} />
+
       {/* 3-Zone Frameless Top Navigation Contract */}
       <Header
         currentPage={currentPage}
@@ -158,6 +162,7 @@ export default function App() {
                 handleOpenConsultation(undefined, undefined, 'Free Site Survey')
               }
             />
+            <BrandMarquee />
             <TestimonialsSection />
             <TrustBar />
             <HomeOverview
