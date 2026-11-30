@@ -153,6 +153,7 @@ export default function App() {
         {currentPage === 'home' && (
           <>
             <Hero
+              onNavigate={handleNavigate}
               onOpenConsultation={() =>
                 handleOpenConsultation(undefined, undefined, 'Free Site Survey')
               }

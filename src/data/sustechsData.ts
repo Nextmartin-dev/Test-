@@ -136,7 +136,7 @@ export const CASE_STUDIES_DROPDOWN_ITEMS: {
     pageId: 'case-study-solar-pergola',
     slug: 'solar-pergola',
     folderName: 'Solar Pergola',
-    summary: '8-panel poolside solar pergola canopy, GivEnergy hybrid & battery',
+    summary: '10-panel poolside solar pergola canopy, GivEnergy hybrid & battery',
     photoCount: 3,
   },
   {
@@ -1042,26 +1042,26 @@ export const CASE_STUDIES: CaseStudy[] = [
     title: 'Solar Pergola · Bespoke Poolside Solar Canopy & GivEnergy Storage',
     clientType: 'Residential Property',
     location: 'Dorset, South Coast',
-    systemSummary: '8-Panel Architectural Solar Pergola Canopy + GivEnergy Hybrid Inverter & Battery',
+    systemSummary: '10-Panel Architectural Solar Pergola Canopy + GivEnergy Hybrid Inverter & Battery',
     metrics: {
-      systemCapacity: '8-Panel Solar Pergola + BESS',
+      systemCapacity: '10-Panel Solar Pergola + BESS',
       annualGenerationOrSavings: '0% VAT Residential',
       co2OffsetPerYear: 'Poolside Dual-Use Canopy',
       paybackAchieved: 'MCS & NICEIC Certified',
     },
     overview:
-      'Sustechs engineered a bespoke architectural Solar Pergola beside a residential swimming pool, turning an outdoor garden canopy into a productive renewable power station. Eight all-black solar PV modules form a clean structural canopy roof feeding a GivEnergy hybrid inverter and floor-standing GivEnergy LiFePO4 battery bank with full AC/DC isolation switchgear.',
+      'Sustechs engineered a bespoke architectural Solar Pergola beside a residential swimming pool, turning an outdoor garden canopy into a productive renewable power station. Ten all-black solar PV modules form a clean structural canopy roof feeding a GivEnergy hybrid inverter and floor-standing GivEnergy LiFePO4 battery bank with full AC/DC isolation switchgear.',
     keyHighlights: [
-      'Custom white poolside pergola structure carrying an 8-panel edge-to-edge all-black Solar PV canopy',
+      'Custom white poolside pergola structure carrying a 10-panel edge-to-edge all-black Solar PV canopy',
       'Wall-mounted GivEnergy Hybrid Inverter with Wi-Fi telemetry, IMO PV DC isolator, and AC rotary isolator on OSB plant board',
       'Floor-standing GivEnergy LiFePO4 battery unit storing daytime solar surplus to power home and swimming pool loads',
     ],
     technologies: [
       {
         name: 'Architectural Solar Pergola',
-        scope: '8-Panel Poolside Structural Canopy',
+        scope: '10-Panel Poolside Structural Canopy',
         details:
-          'Eight all-black monocrystalline solar PV modules mounted directly onto a bespoke white garden pergola structure overlooking the swimming pool, generating clean power while providing sheltered outdoor shade.',
+          'Ten all-black monocrystalline solar PV modules mounted directly onto a bespoke white garden pergola structure overlooking the swimming pool, generating clean power while providing sheltered outdoor shade.',
       },
       {
         name: 'GivEnergy Hybrid & Battery',
@@ -1080,10 +1080,10 @@ export const CASE_STUDIES: CaseStudy[] = [
       {
         src: '/assets/aistudio/IMG_3220HYzaTX_5b79de56.webp',
         mediaType: 'image',
-        title: '8-Panel Poolside Solar Pergola Canopy',
+        title: '10-Panel Poolside Solar Pergola Canopy',
         tag: 'Solar Pergola',
         caption:
-          'Completed 8-panel all-black Solar PV array integrated seamlessly across the white structural pergola beside the outdoor swimming pool.',
+          'Completed 10-panel all-black Solar PV array integrated seamlessly across the white structural pergola beside the outdoor swimming pool.',
       },
       {
         src: '/assets/aistudio/IMG_3009qsnFhq_72f3924b.webp',
