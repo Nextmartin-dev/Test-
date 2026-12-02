@@ -18,6 +18,14 @@ import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { ConsultationModal } from './components/ConsultationModal';
 import { ScrollProgressBar } from './components/ScrollProgressBar';
+import { CookieConsentBanner } from './components/CookieConsentBanner';
+import {
+  ConsentDecision,
+  getAnalyticsConsent,
+  setAnalyticsConsent,
+  trackEvent,
+  trackPageView,
+} from './utils/analytics';
 import { PageId, SolutionSlug } from './types';
 
 const PATH_TO_PAGE: Record<string, PageId> = {
@@ -96,6 +104,9 @@ export default function App() {
   const [prefillNotes, setPrefillNotes] = useState('');
   const [prefillService, setPrefillService] = useState('');
   const [requestType, setRequestType] = useState('Free Site Survey & Consultation');
+  const [showCookieBanner, setShowCookieBanner] = useState(
+    () => getAnalyticsConsent() === null
+  );
 
   useEffect(() => {
     const handlePopState = () => {
@@ -104,6 +115,22 @@ export default function App() {
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  useEffect(() => {
+    const handleContactClick = (event: MouseEvent) => {
+      const target = event.target as HTMLElement | null;
+      const anchor = target?.closest('a');
+      if (!anchor) return;
+      const href = anchor.getAttribute('href') || '';
+      if (href.startsWith('tel:')) {
+        trackEvent('contact_click', { contact_method: 'phone' });
+      } else if (href.startsWith('mailto:')) {
+        trackEvent('contact_click', { contact_method: 'email' });
+      }
+    };
+    document.addEventListener('click', handleContactClick);
+    return () => document.removeEventListener('click', handleContactClick);
   }, []);
 
   useEffect(() => {
@@ -117,6 +144,7 @@ export default function App() {
     if (ogUrlMeta) {
       ogUrlMeta.content = canonicalUrl;
     }
+    trackPageView(canonicalPath, document.title);
   }, [currentPage]);
 
   const handleNavigate = (page: PageId) => {
@@ -137,6 +165,15 @@ export default function App() {
     setPrefillNotes(notes || '');
     setRequestType(sourceLabel);
     setIsConsultationOpen(true);
+    trackEvent('open_consultation', {
+      request_type: sourceLabel,
+      service: serviceTitle || 'general',
+    });
+  };
+
+  const handleConsentDecision = (decision: ConsentDecision) => {
+    setAnalyticsConsent(decision);
+    setShowCookieBanner(false);
   };
 
   const selectedSolutionSlug = getSelectedSolutionSlug(currentPage);
@@ -248,6 +285,7 @@ export default function App() {
       <Footer
         onNavigate={handleNavigate}
         onOpenConsultation={() => handleOpenConsultation(undefined, undefined, 'Free Site Survey')}
+        onOpenCookieSettings={() => setShowCookieBanner(true)}
       />
 
       {/* Interactive Site Survey & Consultation Modal */}
@@ -257,6 +295,13 @@ export default function App() {
         prefillNotes={prefillNotes}
         prefillService={prefillService}
         requestType={requestType}
+      />
+
+      {/* UK Analytics Consent Notice */}
+      <CookieConsentBanner
+        isOpen={showCookieBanner}
+        onDecision={handleConsentDecision}
+        onDismiss={() => setShowCookieBanner(false)}
       />
     </div>
   );

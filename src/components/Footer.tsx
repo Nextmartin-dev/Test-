@@ -6,9 +6,14 @@ import { MapPin, Phone, Mail, Globe, ArrowUp } from 'lucide-react';
 interface FooterProps {
   onNavigate: (page: PageId) => void;
   onOpenConsultation: () => void;
+  onOpenCookieSettings?: () => void;
 }
 
-export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenConsultation }) => {
+export const Footer: React.FC<FooterProps> = ({
+  onNavigate,
+  onOpenConsultation,
+  onOpenCookieSettings,
+}) => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -153,8 +158,17 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenConsultation }
           <div>
             © {new Date().getFullYear()} Sustechs. {COMPANY_DETAILS.legalName} · Company No. {COMPANY_DETAILS.companyNumber}. All rights reserved.
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-6">
             <span>MCS Certified ({COMPANY_DETAILS.mcsNumber}) · RECC Member · NICEIC Approved Contractor</span>
+            {onOpenCookieSettings && (
+              <button
+                type="button"
+                onClick={onOpenCookieSettings}
+                className="text-slate-600 hover:text-slate-950 transition-colors cursor-pointer"
+              >
+                Cookie Preferences
+              </button>
+            )}
             <button
               onClick={scrollToTop}
               className="flex items-center gap-1 text-slate-600 hover:text-slate-950 transition-colors cursor-pointer"

@@ -14,6 +14,7 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import { COMPANY_DETAILS, DORSET_POSTCODE_PREFIXES } from '../data/sustechsData';
+import { trackEvent } from '../utils/analytics';
 
 interface ConsultationModalProps {
   isOpen: boolean;
@@ -149,13 +150,27 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
       });
 
       const result = await response.json().catch(() => null);
-      if (response.ok && (result?.success === 'true' || result?.success === true)) {
-        setDeliveryStatus('sent');
-      } else {
-        setDeliveryStatus('fallback');
-      }
+      const deliveryOk =
+        response.ok && (result?.success === 'true' || result?.success === true);
+      setDeliveryStatus(deliveryOk ? 'sent' : 'fallback');
+      trackEvent('generate_lead', {
+        sector,
+        request_type: requestType,
+        technologies:
+          selectedServices.length > 0 ? selectedServices.join(', ') : 'General Assessment',
+        is_local_dorset: isLocalSouthCoast,
+        delivery_status: deliveryOk ? 'sent' : 'fallback',
+      });
     } catch {
       setDeliveryStatus('fallback');
+      trackEvent('generate_lead', {
+        sector,
+        request_type: requestType,
+        technologies:
+          selectedServices.length > 0 ? selectedServices.join(', ') : 'General Assessment',
+        is_local_dorset: isLocalSouthCoast,
+        delivery_status: 'fallback',
+      });
     } finally {
       setIsSubmitting(false);
       setIsSubmitted(true);
