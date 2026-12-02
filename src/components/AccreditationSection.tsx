@@ -36,9 +36,9 @@ export const AccreditationSection: React.FC = () => {
             <span aria-hidden="true">·</span>
             <span>Accreditations &amp; Engineering</span>
           </div>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 [text-wrap:balance]">
+          <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 [text-wrap:balance]">
             Engineering integrity backed by UK statutory certifications.
-          </h2>
+          </h1>
           <p className="mt-4 text-base text-slate-600 leading-relaxed">
             Renewable installations require exacting electrical standards, robust structural mounting, and formal distribution network approvals. Sustechs maintains full compliance across all national schemes.
           </p>

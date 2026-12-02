@@ -16,9 +16,9 @@ export const FaqSection: React.FC = () => {
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-lime-700">
             <span>Frequently Asked Questions</span>
           </div>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
+          <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
             Answers to common renewable energy questions.
-          </h2>
+          </h1>
           <p className="mt-4 text-base text-slate-600">
             Understand UK planning, DNO applications, Government subsidies, and financial returns.
           </p>

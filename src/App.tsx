@@ -26,6 +26,7 @@ import {
   trackEvent,
   trackPageView,
 } from './utils/analytics';
+import { applyRouteSeo } from './utils/seo';
 import { PageId, SolutionSlug } from './types';
 
 const PATH_TO_PAGE: Record<string, PageId> = {
@@ -134,17 +135,8 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const canonicalPath = PAGE_TO_PATH[currentPage] || '/';
-    const canonicalUrl = `https://sustechs.co.uk${canonicalPath}`;
-    const canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    if (canonicalLink) {
-      canonicalLink.href = canonicalUrl;
-    }
-    const ogUrlMeta = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
-    if (ogUrlMeta) {
-      ogUrlMeta.content = canonicalUrl;
-    }
-    trackPageView(canonicalPath, document.title);
+    const seoMeta = applyRouteSeo(currentPage);
+    trackPageView(seoMeta.path, seoMeta.title);
   }, [currentPage]);
 
   const handleNavigate = (page: PageId) => {

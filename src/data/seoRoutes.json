@@ -1,0 +1,210 @@
+{
+  "home": {
+    "path": "/",
+    "title": "Solar Panels Poole & Dorset | Battery & EV | Sustechs",
+    "description": "MCS-certified solar panel installers in Poole, Dorset & Hampshire. Commercial & home solar PV, battery storage, heat pumps & EV chargers. Book a free survey.",
+    "keywords": "solar panels Poole, solar panel installers Poole, solar PV Dorset, solar panels Bournemouth, battery storage Poole, EV charger installation Dorset, Sustechs",
+    "heading": "Solar Panels & Clean Energy Installers in Poole, Dorset",
+    "summary": "Sustechs designs and installs MCS-certified commercial and domestic solar PV arrays, GivEnergy & Fox ESS battery storage, heat pumps, and EV chargers from 441 Poole Road, Branksome, Poole."
+  },
+  "solutions": {
+    "path": "/solutions",
+    "title": "Solar, Battery, EV & HVAC Solutions | Poole | Sustechs",
+    "description": "Explore turnkey solar PV, LiFePO4 battery storage, OZEV EV chargers, free cooling HVAC, LED lighting & infrared heating across Poole, Dorset & Hampshire.",
+    "keywords": "renewable energy solutions Poole, solar PV Dorset, battery storage, EV chargers, free cooling HVAC, commercial LED lighting, infrared heating",
+    "heading": "Renewable Engineering & Clean Energy Solutions",
+    "summary": "Turnkey commercial and domestic clean energy systems engineered in Poole across Dorset and Hampshire."
+  },
+  "solution-solar-and-battery": {
+    "path": "/solutions/solar-and-battery",
+    "title": "Solar Panels & Battery Storage Poole, Dorset | Sustechs",
+    "description": "Turnkey solar PV & LiFePO4 battery storage (GivEnergy, Fox ESS, Tesla) installed in Poole & Dorset. MCS certified & SSEN G99 approved. Get a free quote.",
+    "keywords": "solar panels Poole, solar panel installers Dorset, battery storage Poole, GivEnergy installer Dorset, Fox ESS installer Poole, commercial solar PV",
+    "heading": "Solar Panels & Battery Storage Systems in Poole & Dorset",
+    "summary": "Tier 1 solar PV panels paired with GivEnergy, Fox ESS, and Tesla Powerwall battery storage, backed by MCS (NIC-600637) and SSEN G99/G100 grid approval."
+  },
+  "solution-ev-charger": {
+    "path": "/solutions/ev-charger",
+    "title": "EV Charger Installation Poole & Dorset | OZEV | Sustechs",
+    "description": "OZEV-approved commercial fleet & home EV charger installers in Poole, Bournemouth & Dorset. Solar-divert & load balancing up to 150kW DC. Book a survey.",
+    "keywords": "EV charger installation Poole, commercial EV charging Dorset, workplace charging scheme OZEV, solar EV charger Bournemouth, Zappi Easee Zaptec installer",
+    "heading": "Commercial & Domestic EV Charger Installation in Poole & Dorset",
+    "summary": "OZEV-authorised AC and rapid DC EV charge points with dynamic load balancing and solar-surplus charging across Dorset and Hampshire."
+  },
+  "solution-energy-monitoring": {
+    "path": "/solutions/energy-monitoring",
+    "title": "Energy Monitoring & Sub-Metering Dorset | Sustechs",
+    "description": "MID-certified circuit energy monitoring & half-hourly CT sub-metering for Dorset businesses and homes. Cut hidden base-load waste. Book an audit today.",
+    "keywords": "energy monitoring Dorset, sub-metering Poole, commercial CT monitoring, ESOS energy telemetry, half hourly power monitoring",
+    "heading": "Real-Time Energy Monitoring & Sub-Metering",
+    "summary": "Precision MID-certified sub-metering and circuit-level telemetry exposing out-of-hours waste and power quality across commercial and residential sites."
+  },
+  "solution-free-cooling": {
+    "path": "/solutions/free-cooling",
+    "title": "Free Cooling & Low-Energy HVAC Systems | Sustechs",
+    "description": "Slash server room & commercial chiller electricity by up to 97% with Air-Site DeltaMaster free cooling systems engineered from Poole across Europe.",
+    "keywords": "free cooling HVAC, server room free cooling UK, DeltaMaster free cooling, Air-Site cooling, low energy data centre cooling",
+    "heading": "Free Cooling & Low-Energy Commercial HVAC Systems",
+    "summary": "Direct ambient air economisers and DeltaMaster server-room free cooling units reducing compressor electricity by up to 97%."
+  },
+  "solution-energy-assessment": {
+    "path": "/solutions/energy-assessment",
+    "title": "Solar Surveys & Energy Audits Poole, Dorset | Sustechs",
+    "description": "Forensic 3D LiDAR solar surveys, half-hourly load audits & SSEN G99 feasibility reports in Poole, Dorset & Hampshire. Request your desktop assessment.",
+    "keywords": "solar site survey Poole, energy assessment Dorset, commercial solar feasibility audit, SSEN G99 capacity check, LiDAR solar modeling",
+    "heading": "Technical Energy Assessments & Solar Feasibility Surveys",
+    "summary": "3D LiDAR solar modelling, half-hourly consumption analysis, thermal heat-loss surveys, and SSEN grid capacity checks."
+  },
+  "solution-residential-and-commercial-led": {
+    "path": "/solutions/residential-and-commercial-led",
+    "title": "Commercial & Home LED Lighting Upgrades Dorset | Sustechs",
+    "description": "NICEIC-certified commercial warehouse, clinic & residential LED lighting retrofits across Poole & Dorset. Cut lighting electricity by up to 78%. Enquire now.",
+    "keywords": "commercial LED lighting Dorset, warehouse LED retrofit Poole, NICEIC lighting installer, emergency lighting BS 5266, PIR LED upgrades",
+    "heading": "Residential & Commercial LED Lighting Upgrades",
+    "summary": "High-efficacy architectural, clinical, and warehouse LED retrofits with PIR daylight harvesting and BS 5266-1 emergency lighting compliance."
+  },
+  "solution-infrared-heating": {
+    "path": "/solutions/infrared-heating",
+    "title": "Far-Infrared Radiant Heating Installers UK | Sustechs",
+    "description": "Zero-maintenance far-infrared heating panels & zoned factory radiant heaters powered by solar PV. Lower heating costs across Dorset & UK. Book a survey.",
+    "keywords": "infrared heating Dorset, far infrared heating panels Poole, factory infrared heaters, Herschel infrared installer, zoned radiant heating",
+    "heading": "Far-Infrared Radiant Heating Systems",
+    "summary": "Slimline far-infrared ceiling and wall panels and industrial bay heaters with smart zoned thermostats and solar PV compatibility."
+  },
+  "case-studies": {
+    "path": "/case-studies",
+    "title": "Solar, Battery & Cooling Case Studies Dorset | Sustechs",
+    "description": "Browse verified solar PV, GivEnergy & Fox ESS battery, EV charger, LED & free cooling installations across Poole, Verwood, Christchurch & Dorset.",
+    "keywords": "solar panel case studies Dorset, Poole solar installations, GivEnergy case study, Fox ESS battery installation, DeltaMaster cooling proof",
+    "heading": "South Coast Renewable & Engineering Case Studies",
+    "summary": "Verified residential and commercial solar PV, battery storage, EV charging, LED lighting, infrared heating, and free cooling projects."
+  },
+  "case-study-verwood-dental": {
+    "path": "/case-studies/verwood-dental",
+    "title": "Verwood Dental Solar PV, MVHR & LED Case Study | Sustechs",
+    "description": "How Sustechs cut Verwood Dental Surgery electricity bills by up to 45% with rooftop solar PV, commercial MVHR heat recovery & clinical LED lighting.",
+    "keywords": "Verwood Dental solar panels, commercial solar Dorset, dental practice LED retrofit, MVHR installation Verwood",
+    "heading": "Verwood Dental · Solar PV, MVHR & LED Energy Upgrade",
+    "summary": "Integrated healthcare energy upgrade in Verwood, Dorset combining pitched rooftop solar panels, loft MVHR heat recovery, and LED lighting."
+  },
+  "case-study-residential-inbuilt-solar-pv": {
+    "path": "/case-studies/residential-in-built-solar-pv",
+    "title": "In-Roof Solar PV & GivEnergy Battery Dorset | Sustechs",
+    "description": "Flush slate in-built solar PV installation paired with GivEnergy hybrid inverter & LiFePO4 battery storage in Dorset. MCS & NICEIC certified.",
+    "keywords": "in-roof solar panels Dorset, in-built solar PV Poole, slate roof solar tiles, GivEnergy hybrid installation",
+    "heading": "Residential In-Built Solar PV & GivEnergy Storage",
+    "summary": "Flush slate-integrated residential solar PV array paired with GivEnergy hybrid inverter and battery storage."
+  },
+  "case-study-residential-fox-ep12": {
+    "path": "/case-studies/residential-fox-ep12",
+    "title": "Residential Solar PV & Fox ESS EP12 Dorset | Sustechs",
+    "description": "Dual-elevation pitched roof solar panels with bird mesh, Fox ESS hybrid inverter & EP12 battery storage installed in Dorset by Sustechs.",
+    "keywords": "Fox ESS EP12 installer Dorset, Fox hybrid inverter Poole, solar panel bird proofing Dorset, home battery storage",
+    "heading": "Residential Solar PV · Fox ESS Hybrid & EP12 Battery",
+    "summary": "All-black pitched roof solar panels with perimeter bird proofing, Fox ESS Hybrid Inverter, and wall-mounted EP12 battery storage."
+  },
+  "case-study-flat-roof-solar": {
+    "path": "/case-studies/flat-roof-solar",
+    "title": "Flat Roof Solar Panels Ballasted Array Dorset | Sustechs",
+    "description": "Zero-penetration 9-panel JA Solar ballasted flat roof installation in Dorset. Aerodynamic weighted consoles protect roof membrane integrity.",
+    "keywords": "flat roof solar panels Dorset, ballasted solar array Poole, non-penetrating flat roof PV, JA Solar installer",
+    "heading": "Flat Roof Solar Installation · Ballasted Console Array",
+    "summary": "Non-penetrating aerodynamic ballasted console solar PV installation preserving flat felt roof waterproofing."
+  },
+  "case-study-complete-solar-battery-ev": {
+    "path": "/case-studies/complete-solar-battery-ev",
+    "title": "Solar, Twin GivEnergy Battery & EV Case Study | Sustechs",
+    "description": "Turnkey Dorset home energy system: multi-aspect slate solar PV, twin GivEnergy batteries, EV charger distribution board & Harvi CT monitoring.",
+    "keywords": "solar battery EV package Dorset, twin GivEnergy battery installation, slate roof solar PV Poole, home EV charger DB",
+    "heading": "Complete Solar, Twin Battery & EV Charger Installation",
+    "summary": "Whole-home energy upgrade featuring slate solar PV arrays, dual GivEnergy batteries, and a dedicated EV charger distribution board."
+  },
+  "case-study-givenergy-gen3": {
+    "path": "/case-studies/givenergy-gen3",
+    "title": "GivEnergy Gen 3 Solar & Battery Case Study | Sustechs",
+    "description": "Pitched roof solar PV array paired with GivEnergy Gen 3 hybrid inverter, battery storage & weatherproof switchgear installed in Dorset by Sustechs.",
+    "keywords": "GivEnergy Gen 3 installer Dorset, solar battery storage Poole, MCS solar installation Dorset",
+    "heading": "Solar & Battery · GivEnergy Gen 3 Hybrid System",
+    "summary": "Residential pitched roof solar PV array and GivEnergy Gen 3 hybrid battery installation in Dorset."
+  },
+  "case-study-givenergy-all-in-one": {
+    "path": "/case-studies/givenergy-all-in-one",
+    "title": "GivEnergy All In One 13.5kWh Battery Dorset | Sustechs",
+    "description": "13.5kWh GivEnergy All-In-One battery storage with whole-home backup Gateway installed in Dorset for power resilience & off-peak tariff savings.",
+    "keywords": "GivEnergy All In One Dorset, 13.5kWh home battery Poole, whole home backup battery UK, GivEnergy Gateway installer",
+    "heading": "GivEnergy All-In-One 13.5kWh & Gateway Installation",
+    "summary": "AC-coupled 13.5kWh GivEnergy All-In-One energy storage and automatic whole-home backup Gateway."
+  },
+  "case-study-solar-pergola": {
+    "path": "/case-studies/solar-pergola",
+    "title": "Bespoke Solar Pergola & GivEnergy Battery | Sustechs",
+    "description": "10-panel all-black architectural poolside solar pergola canopy paired with GivEnergy hybrid inverter & battery in Dorset. Engineered by Sustechs.",
+    "keywords": "solar pergola Dorset, bespoke solar canopy Poole, garden solar pergola UK, GivEnergy battery pergola",
+    "heading": "Architectural Solar Pergola Canopy & Battery Storage",
+    "summary": "10-panel poolside timber pergola solar array generating clean power while sheltering an outdoor seating area in Dorset."
+  },
+  "case-study-beagle-aircraft-led": {
+    "path": "/case-studies/beagle-aircraft-led",
+    "title": "Beagle Aircraft Christchurch LED Case Study | Sustechs",
+    "description": "580+ legacy factory fluorescent lights replaced with high-efficiency commercial LED lighting at Beagle Aircraft in Christchurch, Dorset.",
+    "keywords": "Beagle Aircraft LED, commercial LED Christchurch, factory LED lighting Dorset, industrial lighting retrofit",
+    "heading": "Beagle Aircraft · Christchurch Commercial LED Upgrade",
+    "summary": "Large-scale aerospace manufacturing LED retrofit replacing 580+ fluorescent fittings in Christchurch, Dorset."
+  },
+  "case-study-factory-infrared-heating": {
+    "path": "/case-studies/factory-infrared-heating",
+    "title": "Factory Zoned Infrared Heating Case Study | Sustechs",
+    "description": "Industrial workshop bays fitted with zoned radiant infrared heaters & circuit telemetry, cutting wasted shift-hour electricity across UK factories.",
+    "keywords": "factory infrared heating UK, workshop radiant heaters Dorset, industrial electric heating telemetry",
+    "heading": "Factory Zoned Infrared Heating & Power Telemetry",
+    "summary": "Targeted commercial infrared workshop heaters with circuit-level kW telemetry eliminating out-of-hours heating waste."
+  },
+  "case-study-deltamaster-server-building-4": {
+    "path": "/case-studies/deltamaster-server-building-4",
+    "title": "DeltaMaster Free Cooling Building 4 Case Study | Sustechs",
+    "description": "61kW 3-storey server building cut annual cooling electricity by 97% (378 MWh to 8 MWh/yr, €66,557 saved) with Air-Site DeltaMaster Free Cooling.",
+    "keywords": "DeltaMaster free cooling, server building cooling 97% saving, Air-Site cooling case study",
+    "heading": "DeltaMaster Free Cooling · Server Building 4",
+    "summary": "97% cooling energy reduction from 378 MWh/yr to 8 MWh/yr across a 1,000 sqm 3-storey server facility."
+  },
+  "case-study-deltamaster-server-room-1": {
+    "path": "/case-studies/deltamaster-server-room-1",
+    "title": "DeltaMaster Free Cooling Server Room 1 | Sustechs",
+    "description": "500 sqm residential-zone server room cut cooling energy 97% (284 MWh to 6 MWh/yr) at ultra-quiet 30 dBA at 3m with DeltaMaster Free Cooling.",
+    "keywords": "quiet server room cooling, 30 dBA free cooling, DeltaMaster Server Room 1, Air-Site HVAC",
+    "heading": "DeltaMaster Free Cooling · Server Room 1 (30 dBA)",
+    "summary": "97% cooling reduction in a 500 sqm equipment hall meeting strict 30 dBA residential acoustic limits."
+  },
+  "case-study-deltamaster-server-room-6": {
+    "path": "/case-studies/deltamaster-server-room-6",
+    "title": "DeltaMaster Free Cooling Server Room 6 | Sustechs",
+    "description": "Server Room 6 cut annual cooling power 97% (285 MWh to 8 MWh/yr, €49,557/yr saved) while holding 2 K Delta-T via Air-Site DeltaMaster Free Cooling.",
+    "keywords": "Server Room 6 free cooling, DeltaMaster 2K Delta-T, data centre cooling energy savings",
+    "heading": "DeltaMaster Free Cooling · Server Room 6",
+    "summary": "Twin wall-mounted DeltaMaster units replacing legacy mechanical AC with a 97% reduction in cooling electricity."
+  },
+  "about": {
+    "path": "/about",
+    "title": "About Sustechs | Poole Renewable Engineers Since 2006",
+    "description": "Air-Site Ltd t/a Sustechs: 20+ years engineering solar PV, battery storage & 40,000+ free cooling systems from our Poole showroom at 441 Poole Road.",
+    "keywords": "About Sustechs, Air-Site Ltd Poole, David Saraby Sustechs, renewable energy company Poole, 441 Poole Road showroom",
+    "heading": "About Sustechs · Renewable Engineering Since 2006",
+    "summary": "Based at 441 Poole Road, Branksome, Poole (Company No. 05838247), Air-Site Ltd t/a Sustechs combines 20+ years of HVAC & solar engineering."
+  },
+  "accreditations": {
+    "path": "/accreditations",
+    "title": "MCS, RECC, NICEIC & OZEV Accreditations | Sustechs",
+    "description": "Sustechs is MCS Certified (NIC-600637), RECC, NICEIC Approved & OZEV authorised, managing full SSEN G99 grid approvals across Poole & Dorset.",
+    "keywords": "MCS certified installer Poole, NIC-600637 Sustechs, NICEIC approved solar contractor Dorset, RECC OZEV installer",
+    "heading": "Accreditations, MCS Standards & SSEN Grid Approvals",
+    "summary": "Full UK compliance across MCS (NIC-600637), RECC consumer protection, NICEIC electrical certification, and OZEV EV grants."
+  },
+  "faq": {
+    "path": "/faq",
+    "title": "Solar Panels, G99, Grants & Warranty FAQ | Sustechs",
+    "description": "Answers on UK solar panel grants, Full Expensing tax relief, £7,500 BUS heat pump vouchers, SSEN G98/G99 approvals & Smart Export Guarantee payments.",
+    "keywords": "solar panel FAQ UK, SSEN G99 approval Dorset, Boiler Upgrade Scheme £7500, Full Expensing solar, Smart Export Guarantee",
+    "heading": "Renewable Energy, Solar & UK Grant FAQs",
+    "summary": "Clear answers on DNO G98/G99 approvals, £7,500 BUS heat pump grants, 0% VAT, Full Expensing, warranties, and SEG export payments."
+  }
+}

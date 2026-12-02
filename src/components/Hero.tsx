@@ -51,10 +51,10 @@ const HERO_SLIDES: HeroSlide[] = [
       'Poole Centre of Excellence',
       `MCS ${COMPANY_DETAILS.mcsNumber}`,
     ],
-    headlineLead: 'Decarbonise your power.',
-    headlineAccent: 'Protect your bottom line.',
+    headlineLead: 'Solar Panels & Clean Energy.',
+    headlineAccent: 'Engineered in Poole, Dorset.',
     subtitle:
-      'Sustechs designs, supplies, and installs precision commercial and domestic solar PV arrays, battery energy storage systems (BESS), heat pumps, and EV charging infrastructure. We manage full Scottish & Southern Electricity Networks (SSEN) G99 grid approvals from our technical centre in Poole.',
+      'Sustechs designs, supplies, and installs precision commercial and domestic solar PV arrays, battery energy storage systems (BESS), heat pumps, and EV charging infrastructure across Poole, Bournemouth, Dorset, and Hampshire with full SSEN G99 grid approvals.',
     highlights: [
       'MCS Certified (NIC-600637) & RECC Assured',
       'Full SSEN G98/G99 DNO Grid Connection',
