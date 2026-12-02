@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = join(__dirname, '..');
 const DIST_DIR = join(ROOT_DIR, 'dist');
+const SEO_DIST_DIR = join(DIST_DIR, '_seo');
 const BASE_URL = 'https://sustechs.co.uk';
 
 const seoRoutes = JSON.parse(
@@ -43,9 +44,14 @@ function replaceMetaContent(html, selectorAttr, selectorVal, newContent) {
   return html.replace(reversePattern, `$1${escapedVal}$3`);
 }
 
+const navLinksHtml = Object.values(seoRoutes)
+  .map((entry) => `<a href="${escapeAttr(entry.path)}">${escapeHtml(entry.heading)}</a>`)
+  .join(' · ');
+
+const redirectLines = [];
 let generatedCount = 0;
 
-for (const [pageId, meta] of Object.entries(seoRoutes)) {
+for (const meta of Object.values(seoRoutes)) {
   if (meta.path === '/') continue;
 
   const canonicalUrl = `${BASE_URL}${meta.path}`;
@@ -65,13 +71,30 @@ for (const [pageId, meta] of Object.entries(seoRoutes)) {
   html = replaceMetaContent(html, 'name', 'twitter:title', meta.title);
   html = replaceMetaContent(html, 'name', 'twitter:description', meta.description);
 
-  const noscriptBlock = `    <noscript><main style="max-width:800px;margin:2rem auto;padding:1rem;font-family:sans-serif"><h1>${escapeHtml(meta.heading)}</h1><p>${escapeHtml(meta.summary)}</p><p>Sustechs · 441 Poole Road, Branksome, Poole, Dorset BH12 1DH · 01202 901110 · <a href="/">Home</a> · <a href="/solutions">Solutions</a> · <a href="/case-studies">Case Studies</a> · <a href="/about">About</a> · <a href="/accreditations">Accreditations</a> · <a href="/faq">FAQ</a></p></main></noscript>`;
-  html = html.replace('</body>', `${noscriptBlock}\n  </body>`);
+  const rootFallbackHtml = `<div id="root"><main id="static-seo-shell" style="max-width:800px;margin:2rem auto;padding:1rem;font-family:sans-serif"><h1>${escapeHtml(
+    meta.heading
+  )}</h1><p>${escapeHtml(
+    meta.summary
+  )}</p><p>Sustechs · 441 Poole Road, Branksome, Poole, Dorset BH12 1DH · 01202 901110</p><nav aria-label="Site links">${navLinksHtml}</nav></main></div>`;
 
-  const routeDir = join(DIST_DIR, meta.path.replace(/^\/+/, ''));
-  mkdirSync(routeDir, { recursive: true });
-  writeFileSync(join(routeDir, 'index.html'), html, 'utf-8');
+  html = html.replace(
+    /<div id="root">[\s\S]*?<\/main>\s*<\/div>/is,
+    rootFallbackHtml
+  );
+
+  const cleanRoute = meta.path.replace(/^\/+/, '');
+  const outFile = join(SEO_DIST_DIR, `${cleanRoute}.html`);
+  mkdirSync(dirname(outFile), { recursive: true });
+  writeFileSync(outFile, html, 'utf-8');
+
+  const targetRewrite = `/_seo/${cleanRoute}.html`;
+  redirectLines.push(`${meta.path} ${targetRewrite} 200`);
+  redirectLines.push(`${meta.path}/ ${targetRewrite} 200`);
   generatedCount += 1;
 }
 
-console.log(`Pre-rendered SEO route shells for ${generatedCount} routes in dist/`);
+// Update dist/_redirects so Netlify serves every route at HTTP 200 directly without 301 folder redirects
+redirectLines.push('/* /index.html 200');
+writeFileSync(join(DIST_DIR, '_redirects'), `${redirectLines.join('\n')}\n`, 'utf-8');
+
+console.log(`Pre-rendered ${generatedCount} SEO route shells in dist/_seo/ and updated dist/_redirects`);
