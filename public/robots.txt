@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sustechs.co.uk/sitemap.xml
