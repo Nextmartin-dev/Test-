@@ -35,7 +35,11 @@ export type PageId =
   | 'case-study-deltamaster-server-room-6'
   | 'about'
   | 'accreditations'
-  | 'faq';
+  | 'faq'
+  | 'local-poole'
+  | 'local-bournemouth'
+  | 'local-dorset'
+  | 'local-hampshire';
 
 export interface TechSpecification {
   label: string;

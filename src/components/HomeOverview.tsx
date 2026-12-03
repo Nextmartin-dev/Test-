@@ -155,6 +155,54 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({ onNavigate, onOpenCo
             </span>
           </div>
         </div>
+
+        {/* Regional Local Landing Page Links */}
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {[
+            {
+              page: 'local-poole' as PageId,
+              href: '/solar-panels-poole',
+              area: 'Poole & Sandbanks',
+              sub: 'Showroom HQ · BH12–BH18',
+            },
+            {
+              page: 'local-bournemouth' as PageId,
+              href: '/solar-panels-bournemouth',
+              area: 'Bournemouth & Christchurch',
+              sub: 'Residential & Commercial · BH1–BH23',
+            },
+            {
+              page: 'local-dorset' as PageId,
+              href: '/solar-panels-dorset',
+              area: 'Wimborne, Verwood & Dorset',
+              sub: 'Solar, BESS & £7,500 BUS · DT & BH',
+            },
+            {
+              page: 'local-hampshire' as PageId,
+              href: '/solar-panels-hampshire',
+              area: 'New Forest & Hampshire',
+              sub: 'Ringwood, Lymington & Southampton',
+            },
+          ].map((loc) => (
+            <a
+              key={loc.page}
+              href={loc.href}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate(loc.page);
+              }}
+              className="group rounded-xl border border-slate-200 bg-white px-5 py-4 transition-colors hover:border-lime-500 flex items-center justify-between gap-3"
+            >
+              <div>
+                <div className="text-sm font-bold text-slate-900 group-hover:text-lime-800 transition-colors">
+                  Solar Panels {loc.area}
+                </div>
+                <div className="mt-0.5 text-xs text-slate-500">{loc.sub}</div>
+              </div>
+              <ArrowRight className="h-4 w-4 text-lime-700 shrink-0 transition-transform group-hover:translate-x-1" />
+            </a>
+          ))}
+        </div>
       </div>
     </section>
   );

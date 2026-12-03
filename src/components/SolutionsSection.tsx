@@ -82,7 +82,11 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
                 </div>
 
                 <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 [text-wrap:balance]">
-                  {focusedSolution.title}
+                  {focusedSolution.slug === 'solar-and-battery'
+                    ? 'Solar Panels & Battery Storage Systems in Poole & Dorset'
+                    : focusedSolution.slug === 'ev-charger'
+                    ? 'Commercial & Domestic EV Charger Installation in Poole & Dorset'
+                    : focusedSolution.title}
                 </h1>
 
                 <p className="mt-3 text-base sm:text-lg text-slate-700 font-medium">

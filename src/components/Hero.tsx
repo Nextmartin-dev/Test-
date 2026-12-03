@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { COMPANY_DETAILS } from '../data/sustechsData';
 import { PageId } from '../types';
+import winterGridBackupImg from '../assets/images/winter_christmas_white_batteries_1796298273905.jpg';
 
 interface HeroProps {
   onOpenConsultation: () => void;
@@ -116,6 +117,34 @@ const HERO_SLIDES: HeroSlide[] = [
     secondaryLink: {
       label: 'View Solar Pergola Case Study',
       page: 'case-study-solar-pergola',
+    },
+  },
+  {
+    id: 'winter-deals-grid-resilience',
+    tabLabel: '04',
+    captionTitle: 'Winter Deals & Backup',
+    captionSub: 'Grid Outage Protection · 0% VAT',
+    mediaType: 'image',
+    src: winterGridBackupImg,
+    alt: 'Snow-dusted Christmas trees outside a modern British home with wall-mounted home batteries, solar inverters, and smart EV chargers inside the lit garage bay',
+    kickerParts: [
+      'Winter Deals & Grid News',
+      'Outage Backup Resilience',
+      '0% VAT Eligible',
+    ],
+    headlineLead: 'Stay powered through',
+    headlineAccent: 'winter grid outages.',
+    subtitle:
+      'With recent UK winter grid margin notices and storm outage preparedness in the headlines, protect your property with automatic whole-home battery backup. Ask about Sustechs’ seasonal Winter Solar & Battery Deals across GivEnergy, Fox ESS, and Tesla Powerwall 3—installed with 0% VAT across Dorset & Hampshire.',
+    highlights: [
+      'Seasonal Winter Solar & Battery Backup Deals',
+      'Seamless Outage Switchover (EPS / Gateway)',
+      '0% VAT Domestic · Commercial Full Expensing',
+      'Priority Winter Surveys Across Poole & Dorset',
+    ],
+    secondaryLink: {
+      label: 'View Whole-Home Backup Case Study',
+      page: 'case-study-givenergy-all-in-one',
     },
   },
 ];

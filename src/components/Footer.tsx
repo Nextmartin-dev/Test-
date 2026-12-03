@@ -131,6 +131,32 @@ export const Footer: React.FC<FooterProps> = ({
                 </a>
               </li>
             </ul>
+
+            <div className="mt-6 text-xs font-bold uppercase tracking-wider text-slate-900">
+              Areas Covered
+            </div>
+            <ul className="mt-3 space-y-2">
+              <li>
+                <a href="/solar-panels-poole" onClick={(e) => handleNav(e, 'local-poole')} className="hover:text-slate-950 transition-colors">
+                  Solar Panels Poole
+                </a>
+              </li>
+              <li>
+                <a href="/solar-panels-bournemouth" onClick={(e) => handleNav(e, 'local-bournemouth')} className="hover:text-slate-950 transition-colors">
+                  Solar Panels Bournemouth
+                </a>
+              </li>
+              <li>
+                <a href="/solar-panels-dorset" onClick={(e) => handleNav(e, 'local-dorset')} className="hover:text-slate-950 transition-colors">
+                  Solar Panels Dorset
+                </a>
+              </li>
+              <li>
+                <a href="/solar-panels-hampshire" onClick={(e) => handleNav(e, 'local-hampshire')} className="hover:text-slate-950 transition-colors">
+                  Solar Panels Hampshire
+                </a>
+              </li>
+            </ul>
           </div>
 
           {/* Consultation & Legal */}

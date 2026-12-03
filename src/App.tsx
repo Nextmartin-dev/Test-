@@ -19,6 +19,8 @@ import { Footer } from './components/Footer';
 import { ConsultationModal } from './components/ConsultationModal';
 import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
+import { LocalAreaPage } from './components/LocalAreaPage';
+import { LocalAreaId } from './data/localAreaData';
 import {
   ConsentDecision,
   getAnalyticsConsent,
@@ -56,6 +58,10 @@ const PATH_TO_PAGE: Record<string, PageId> = {
   '/about': 'about',
   '/accreditations': 'accreditations',
   '/faq': 'faq',
+  '/solar-panels-poole': 'local-poole',
+  '/solar-panels-bournemouth': 'local-bournemouth',
+  '/solar-panels-dorset': 'local-dorset',
+  '/solar-panels-hampshire': 'local-hampshire',
 };
 
 const PAGE_TO_PATH: Record<PageId, string> = {
@@ -85,6 +91,10 @@ const PAGE_TO_PATH: Record<PageId, string> = {
   about: '/about',
   accreditations: '/accreditations',
   faq: '/faq',
+  'local-poole': '/solar-panels-poole',
+  'local-bournemouth': '/solar-panels-bournemouth',
+  'local-dorset': '/solar-panels-dorset',
+  'local-hampshire': '/solar-panels-hampshire',
 };
 
 function getInitialPage(): PageId {
@@ -271,6 +281,14 @@ export default function App() {
         )}
 
         {currentPage === 'faq' && <FaqSection />}
+
+        {currentPage.startsWith('local-') && (
+          <LocalAreaPage
+            areaId={currentPage as LocalAreaId}
+            onNavigate={handleNavigate}
+            onOpenConsultation={handleOpenConsultation}
+          />
+        )}
       </main>
 
       {/* Quiet Corporate Footer */}
