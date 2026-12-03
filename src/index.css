@@ -116,3 +116,114 @@ h1, h2, h3, h4, h5, h6 {
     width: auto;
   }
 }
+
+/* Fixed bottom-right renewable energy illustration animations */
+@keyframes eco-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes eco-float-up {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translate3d(3px, -8px, 0);
+    opacity: 0.6;
+  }
+}
+
+@keyframes eco-leaf-sway {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(5px, -6px, 0) rotate(8deg);
+  }
+}
+
+@keyframes eco-pulse-soft {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes eco-water-dash {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -60;
+  }
+}
+
+.eco-spin-slow {
+  animation: eco-rotate 9.5s linear infinite;
+}
+
+.eco-spin-fast {
+  animation: eco-rotate 6.5s linear infinite;
+}
+
+.eco-spin-very-slow {
+  animation: eco-rotate 48s linear infinite;
+}
+
+.eco-orbit-slow {
+  animation: eco-rotate 60s linear infinite;
+}
+
+.eco-steam-drift {
+  animation: eco-float-up 5.5s ease-in-out infinite;
+}
+
+.eco-steam-drift-delayed {
+  animation: eco-float-up 6.5s ease-in-out 1.4s infinite;
+}
+
+.eco-leaf-float-a {
+  animation: eco-leaf-sway 5s ease-in-out infinite;
+}
+
+.eco-leaf-float-b {
+  animation: eco-leaf-sway 6.2s ease-in-out 1.2s infinite;
+}
+
+.eco-sun-shimmer {
+  animation: eco-pulse-soft 3.6s ease-in-out infinite;
+}
+
+.eco-sun-rays {
+  animation: eco-pulse-soft 4.8s ease-in-out infinite;
+}
+
+.eco-water-flow {
+  animation: eco-water-dash 2.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eco-spin-slow,
+  .eco-spin-fast,
+  .eco-spin-very-slow,
+  .eco-orbit-slow,
+  .eco-steam-drift,
+  .eco-steam-drift-delayed,
+  .eco-leaf-float-a,
+  .eco-leaf-float-b,
+  .eco-sun-shimmer,
+  .eco-sun-rays,
+  .eco-water-flow {
+    animation: none;
+  }
+}

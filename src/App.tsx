@@ -20,6 +20,7 @@ import { ConsultationModal } from './components/ConsultationModal';
 import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
 import { LocalAreaPage } from './components/LocalAreaPage';
+import { RenewableBackdrop } from './components/RenewableBackdrop';
 import { LocalAreaId } from './data/localAreaData';
 import {
   ConsentDecision,
@@ -182,7 +183,8 @@ export default function App() {
   const isSolutionPage = currentPage === 'solutions' || Boolean(selectedSolutionSlug);
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-lime-300 selection:text-slate-950">
+    <div className="min-h-screen flex flex-col relative text-slate-900 font-sans selection:bg-lime-300 selection:text-slate-950">
+      <RenewableBackdrop />
       <ScrollProgressBar currentPage={currentPage} />
 
       {/* 3-Zone Frameless Top Navigation Contract */}
@@ -192,7 +194,7 @@ export default function App() {
         onOpenConsultation={() => handleOpenConsultation(undefined, undefined, 'Consultation Request')}
       />
 
-      <main className="flex-grow">
+      <main className="flex-grow relative z-10">
         {currentPage === 'home' && (
           <>
             <Hero

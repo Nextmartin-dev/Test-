@@ -24,7 +24,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
   // Dedicated Page View for any of the 5 Dropdown Solutions
   if (focusedSolution) {
     return (
-      <section id="solutions" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-white">
+      <section id="solutions" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-transparent">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Top Breadcrumb & Quick Solution Switcher */}
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-8 border-b border-slate-200">
@@ -360,7 +360,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
   };
 
   return (
-    <section id="solutions" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-white">
+    <section id="solutions" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-transparent">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">

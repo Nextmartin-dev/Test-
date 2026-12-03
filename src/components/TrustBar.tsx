@@ -3,7 +3,7 @@ import { TRUST_METRICS } from '../data/sustechsData';
 
 export const TrustBar: React.FC = () => {
   return (
-    <section className="relative z-10 border-y border-slate-200 bg-slate-50 py-8">
+    <section className="relative z-10 border-y border-slate-200 bg-slate-50/55 backdrop-blur-[2px] py-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 gap-6 md:grid-cols-4 md:gap-8">
           {TRUST_METRICS.map((item) => (

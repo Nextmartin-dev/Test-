@@ -10,7 +10,7 @@ export const FaqSection: React.FC = () => {
   };
 
   return (
-    <section id="faq" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-white">
+    <section id="faq" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-transparent">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-lime-700">

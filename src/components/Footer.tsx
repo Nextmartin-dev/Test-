@@ -24,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({
   };
 
   return (
-    <footer className="border-t border-slate-200 bg-slate-50 text-slate-600 text-xs">
+    <footer className="relative z-10 border-t border-slate-200 bg-slate-50/65 backdrop-blur-[2px] text-slate-600 text-xs">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Brand & Address Column */}

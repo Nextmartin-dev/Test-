@@ -262,7 +262,7 @@ export const TestimonialsSection: React.FC = () => {
     <section
       id="testimonials"
       aria-labelledby="reviews-heading"
-      className="py-16 lg:py-24 bg-slate-50/75 border-t border-slate-200 overflow-hidden"
+      className="py-16 lg:py-24 bg-slate-50/45 border-t border-slate-200 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}

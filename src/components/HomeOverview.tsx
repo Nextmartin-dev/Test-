@@ -56,7 +56,7 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({ onNavigate, onOpenCo
   ];
 
   return (
-    <section className="py-20 lg:py-28 bg-white">
+    <section className="py-20 lg:py-28 bg-transparent">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl">
@@ -91,7 +91,7 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({ onNavigate, onOpenCo
               key={item.page}
               type="button"
               onClick={() => onNavigate(item.page)}
-              className="group text-left rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 transition-all duration-200 hover:border-lime-500 hover:shadow-md hover:shadow-slate-900/5 cursor-pointer flex flex-col justify-between"
+              className="group text-left rounded-2xl border border-slate-200 bg-white/90 backdrop-blur-[2px] p-6 sm:p-8 transition-all duration-200 hover:border-lime-500 hover:shadow-md hover:shadow-slate-900/5 cursor-pointer flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -115,7 +115,7 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({ onNavigate, onOpenCo
         </div>
 
         {/* Showroom Visit & Consultation Strip */}
-        <div className="mt-12 rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50 via-white to-lime-50/70 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div className="mt-12 rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50/90 via-white/90 to-lime-50/85 backdrop-blur-[2px] p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="flex items-start gap-4">
             <MapPin className="h-6 w-6 text-lime-700 shrink-0 mt-0.5" />
             <div>
@@ -191,7 +191,7 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({ onNavigate, onOpenCo
                 e.preventDefault();
                 onNavigate(loc.page);
               }}
-              className="group rounded-xl border border-slate-200 bg-white px-5 py-4 transition-colors hover:border-lime-500 flex items-center justify-between gap-3"
+              className="group rounded-xl border border-slate-200 bg-white/90 backdrop-blur-[2px] px-5 py-4 transition-colors hover:border-lime-500 flex items-center justify-between gap-3"
             >
               <div>
                 <div className="text-sm font-bold text-slate-900 group-hover:text-lime-800 transition-colors">

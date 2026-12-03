@@ -18,7 +18,7 @@ export const LocalAreaPage: React.FC<LocalAreaPageProps> = ({
   const area = LOCAL_AREAS_BY_ID[areaId] || LOCAL_AREA_LIST[0];
 
   return (
-    <section id="local-area" className="pt-28 pb-20 lg:pt-36 lg:pb-28 bg-white">
+    <section id="local-area" className="pt-28 pb-20 lg:pt-36 lg:pb-28 bg-transparent">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb & Local Area Switcher */}
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-8 border-b border-slate-200">
@@ -171,7 +171,7 @@ export const LocalAreaPage: React.FC<LocalAreaPageProps> = ({
             {area.localAdvantages.map((adv, idx) => (
               <div
                 key={adv.title}
-                className="rounded-2xl border border-slate-200 bg-white p-6"
+                className="rounded-2xl border border-slate-200 bg-white/90 backdrop-blur-[2px] p-6"
               >
                 <div className="flex items-center gap-3">
                   <span className="font-mono text-xs font-bold text-lime-700 tabular-nums">
@@ -212,7 +212,7 @@ export const LocalAreaPage: React.FC<LocalAreaPageProps> = ({
                 key={cs.pageId}
                 type="button"
                 onClick={() => onNavigate(cs.pageId)}
-                className="group text-left rounded-2xl border border-slate-200 bg-white p-6 transition-all hover:border-lime-500 hover:shadow-md cursor-pointer flex flex-col justify-between"
+                className="group text-left rounded-2xl border border-slate-200 bg-white/90 backdrop-blur-[2px] p-6 transition-all hover:border-lime-500 hover:shadow-md cursor-pointer flex flex-col justify-between"
               >
                 <div>
                   <div className="text-xs font-mono font-semibold text-lime-700">

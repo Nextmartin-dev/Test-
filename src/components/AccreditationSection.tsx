@@ -27,7 +27,7 @@ export const AccreditationSection: React.FC = () => {
   ];
 
   return (
-    <section id="standards" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-white">
+    <section id="standards" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-transparent">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl">

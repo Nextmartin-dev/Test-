@@ -58,7 +58,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({
     const activePhoto = gallery[selectedPhotoIndex] || gallery[0];
 
     return (
-      <section id="case-studies" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-white">
+      <section id="case-studies" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-transparent">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Top Breadcrumb & Folder Switcher */}
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-8 border-b border-slate-200">
@@ -428,7 +428,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({
   });
 
   return (
-    <section id="case-studies" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-white">
+    <section id="case-studies" className="pt-28 pb-20 lg:pt-36 lg:pb-28 relative bg-transparent">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">

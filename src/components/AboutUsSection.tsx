@@ -85,7 +85,7 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
   ];
 
   return (
-    <div id="about" className="bg-white">
+    <div id="about" className="bg-transparent">
       {/* Full-Bleed Hero Banner with Scroll Fade-Away Effect */}
       <section className="relative isolate min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-20 lg:pt-32 lg:pb-24 bg-white">
         {/* Background Storefront Image with Scroll Fade */}
@@ -181,7 +181,7 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
       </section>
 
       {/* Main Content Below Hero */}
-      <section className="py-16 lg:py-24 relative bg-white">
+      <section className="py-16 lg:py-24 relative bg-transparent">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Verified Track Record Bar */}
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">

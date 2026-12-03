@@ -279,7 +279,7 @@ export const BrandMarquee: React.FC = () => {
   return (
     <section
       aria-label="Approved renewable hardware brands we install"
-      className="relative bg-white border-y border-slate-200/80 py-5 sm:py-6 overflow-hidden"
+      className="relative bg-white/85 backdrop-blur-[2px] border-y border-slate-200/80 py-5 sm:py-6 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mb-3 text-center">
         <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
