@@ -74,6 +74,11 @@ export const SOLUTIONS_DROPDOWN_ITEMS: {
     label: 'Infrared Heating',
     summary: 'Far-infrared radiant panels with smart zoned thermostatic control',
   },
+  {
+    slug: 'heat-pumps',
+    label: 'Heat Pumps',
+    summary: 'MCS air & ground source heat pumps with £7,500 BUS grant',
+  },
 ];
 
 export const CASE_STUDIES_DROPDOWN_ITEMS: {
@@ -504,7 +509,9 @@ export const SOLUTIONS: RenewableSolution[] = [
   },
   {
     id: 'heat-pumps',
+    slug: 'heat-pumps',
     title: 'Air & Ground Source Heat Pumps',
+    shortTitle: 'Heat Pumps',
     subtitle: 'Ultra-efficient hydronic heating and cooling eliminating fossil gas and oil dependency',
     sector: 'both',
     image: heatPumpHomeImg,

@@ -7,7 +7,8 @@ export type SolutionSlug =
   | 'free-cooling'
   | 'energy-assessment'
   | 'residential-and-commercial-led'
-  | 'infrared-heating';
+  | 'infrared-heating'
+  | 'heat-pumps';
 
 export type PageId =
   | 'home'
@@ -19,6 +20,7 @@ export type PageId =
   | 'solution-energy-assessment'
   | 'solution-residential-and-commercial-led'
   | 'solution-infrared-heating'
+  | 'solution-heat-pumps'
   | 'case-studies'
   | 'case-study-verwood-dental'
   | 'case-study-residential-inbuilt-solar-pv'
