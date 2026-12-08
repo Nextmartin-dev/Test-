@@ -36,9 +36,9 @@ export const LOCAL_AREA_LIST: LocalAreaConfig[] = [
     eyebrow: 'Poole Centre of Excellence · 441 Poole Road (BH12)',
     h1: 'Solar Panels & Battery Storage Installers in Poole',
     subtitle:
-      'Headquartered at 441 Poole Road, Branksome (BH12 1DH), Sustechs designs and installs MCS-certified solar PV arrays, GivEnergy & Fox ESS batteries, and OZEV EV chargers across Poole.',
+      'Headquartered at 441 Poole Road, Branksome (BH12 1DH), Sustechs delivers domestic renewables in Poole—MCS-certified solar panels, hybrid solar inverters, battery storage, heat pumps, and OZEV EV chargers.',
     intro:
-      'Whether you live in Sandbanks, Canford Cliffs, Broadstone, Creekmoor, or run commercial premises on Nuffield or Mannings Heath industrial estates, our in-house Poole engineers handle everything from 3D LiDAR roof surveys and SSEN G98/G99 approvals to tidy NICEIC commissioning.',
+      'As trusted solar panel and battery storage installers in Poole, our in-house engineers serve Sandbanks, Canford Cliffs, Broadstone, Creekmoor, and Nuffield & Mannings Heath estates—managing 3D LiDAR surveys, SSEN G98/G99 approvals, solar inverters, and NICEIC commissioning.',
     postcodes: 'BH12, BH13, BH14, BH15, BH16, BH17, BH18',
     townsCovered: [
       'Branksome',
@@ -58,9 +58,9 @@ export const LOCAL_AREA_LIST: LocalAreaConfig[] = [
     heroImageAlt: 'Sustechs Sustainable Technology and Solutions Showroom at 441 Poole Road, Branksome, Poole',
     localAdvantages: [
       {
-        title: 'Visit Working Solar & Battery Hardware Locally',
+        title: 'Solar Inverters, Batteries & Domestic Renewables Showroom',
         detail:
-          'Inspect live Fox ESS & GivEnergy battery walls, hybrid inverters, and smart EV charge points in person at our Poole Road hub before committing.',
+          'Compare working Fox ESS & GivEnergy battery walls, hybrid solar inverters, and EV charge points in person at our Poole Road showroom before choosing.',
       },
       {
         title: 'Coastal Wind-Load & Marine-Grade Mounting',
@@ -101,9 +101,9 @@ export const LOCAL_AREA_LIST: LocalAreaConfig[] = [
     eyebrow: 'Bournemouth, Christchurch & Surrounding BH Postcodes',
     h1: 'Solar Panels & Battery Installers in Bournemouth & Christchurch',
     subtitle:
-      'Just minutes from Westbourne and Bournemouth town centre, our MCS-certified engineering team installs residential and commercial solar PV, battery backup, and EV charging across the conurbation.',
+      'Just minutes from Westbourne and Bournemouth town centre, our MCS-certified engineering team delivers residential and commercial solar panel installation across Bournemouth, battery backup, and EV charging.',
     intro:
-      'From Victorian slate rooftops in Westbourne and Southbourne to commercial clinics, hotels, and aerospace warehouses near Bournemouth Airport and Christchurch, Sustechs provides bespoke solar design without subcontracted sales teams.',
+      'From Victorian slate rooftops in Westbourne and Southbourne to commercial clinics, hotels, and aerospace warehouses near Bournemouth Airport and Christchurch, Sustechs provides bespoke solar panel installation in Bournemouth with hybrid solar inverters and zero subcontracted sales teams.',
     postcodes: 'BH1, BH2, BH3, BH4, BH5, BH6, BH7, BH8, BH9, BH10, BH11, BH22, BH23',
     townsCovered: [
       'Bournemouth',
@@ -166,9 +166,9 @@ export const LOCAL_AREA_LIST: LocalAreaConfig[] = [
     eyebrow: 'County-Wide Commercial & Domestic Renewables Across Dorset',
     h1: 'MCS Solar Panel & Heat Pump Installers Across Dorset',
     subtitle:
-      'Serving homes, dental practices, farms, factories, and estates throughout Dorset—from Wimborne and Verwood to Dorchester, Blandford Forum, Wareham, and Weymouth.',
+      'MCS solar panel, air source heat pump, and ground source heat pump installers serving homes, clinics, farms, and factories throughout Dorset—Wimborne, Verwood, Dorchester, Blandford, and Weymouth.',
     intro:
-      'As an established Poole contractor trading since June 2006 (Air-Site Ltd t/a Sustechs), we engineer complete energy autonomy across rural and urban Dorset: rooftop & ground-mount solar PV, high-capacity BESS batteries, air source heat pumps (£7,500 BUS grant), and infrared workshop heating.',
+      'As an established Poole contractor trading since June 2006 (Air-Site Ltd t/a Sustechs), we engineer complete energy autonomy across rural and urban Dorset: rooftop & ground-mount solar panels, high-capacity BESS batteries, air & ground source heat pumps (£7,500 BUS grant), and infrared heating.',
     postcodes: 'BH12–BH21, BH31, DT1–DT11, SP7, SP8',
     townsCovered: [
       'Wimborne Minster',
@@ -188,9 +188,9 @@ export const LOCAL_AREA_LIST: LocalAreaConfig[] = [
     heroImageAlt: 'Rooftop solar PV and MVHR clinical installation completed in Verwood, Dorset by Sustechs',
     localAdvantages: [
       {
-        title: 'Rural & Off-Gas Grid Heat Pump + Solar Experts',
+        title: 'Air & Ground Source Heat Pump Installers in Dorset',
         detail:
-          'Combine £7,500 Boiler Upgrade Scheme (BUS) air source heat pumps with battery storage to replace expensive oil or LPG heating in rural Dorset homes.',
+          'Combine £7,500 Boiler Upgrade Scheme (BUS) air source or ground source heat pumps with solar & battery storage to replace oil or LPG heating in Dorset.',
       },
       {
         title: 'Full Multi-Technology Commercial Engineering',

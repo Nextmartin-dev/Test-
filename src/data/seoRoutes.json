@@ -1,11 +1,11 @@
 {
   "home": {
     "path": "/",
-    "title": "Solar Panels Poole & Dorset | Battery & EV | Sustechs",
-    "description": "MCS-certified solar panel installers in Poole, Dorset & Hampshire. Commercial & home solar PV, battery storage, heat pumps & EV chargers. Book a free survey.",
-    "keywords": "solar panels Poole, solar panel installers Poole, solar PV Dorset, solar panels Bournemouth, battery storage Poole, EV charger installation Dorset, Sustechs",
-    "heading": "Solar Panels & Clean Energy Installers in Poole, Dorset",
-    "summary": "Sustechs designs and installs MCS-certified commercial and domestic solar PV arrays, GivEnergy & Fox ESS battery storage, heat pumps, and EV chargers from 441 Poole Road, Branksome, Poole."
+    "title": "Solar Panels & Battery Storage Poole, Dorset | Sustechs",
+    "description": "MCS-certified domestic renewables & solar panel installers in Poole & Dorset. Solar PV, inverters, GivEnergy & Fox ESS battery storage, heat pumps & EV chargers.",
+    "keywords": "solar panels Poole, battery storage Poole, domestic renewables Poole, solar inverters Poole, solar panels Dorset, solar panels Bournemouth, Sustechs",
+    "heading": "Solar Panels, Battery Storage & Domestic Renewables in Poole, Dorset",
+    "summary": "Sustechs designs and installs MCS-certified domestic renewables and commercial solar PV arrays, solar inverters, battery storage, air & ground source heat pumps, and EV chargers from 441 Poole Road, Branksome, Poole."
   },
   "solutions": {
     "path": "/solutions",
@@ -17,11 +17,11 @@
   },
   "solution-solar-and-battery": {
     "path": "/solutions/solar-and-battery",
-    "title": "Solar Panels & Battery Storage Poole, Dorset | Sustechs",
-    "description": "Turnkey solar PV & LiFePO4 battery storage (GivEnergy, Fox ESS, Tesla) installed in Poole & Dorset. MCS certified & SSEN G99 approved. Get a free quote.",
-    "keywords": "solar panels Poole, solar panel installers Dorset, battery storage Poole, GivEnergy installer Dorset, Fox ESS installer Poole, commercial solar PV",
-    "heading": "Solar Panels & Battery Storage Systems in Poole & Dorset",
-    "summary": "Tier 1 solar PV panels paired with GivEnergy, Fox ESS, and Tesla Powerwall battery storage, backed by MCS (NIC-600637) and SSEN G99/G100 grid approval."
+    "title": "Solar Panels, Inverters & Battery Storage Poole | Sustechs",
+    "description": "Poole solar panels, hybrid solar inverters & battery storage installers (GivEnergy, Fox ESS, Tesla). 0% VAT domestic & SSEN G99 approved. Book a free survey.",
+    "keywords": "solar panels Poole, battery storage Poole, battery storage installers Poole, solar inverters Poole, solar panel installers Dorset, GivEnergy installer Dorset, Fox ESS installer Poole",
+    "heading": "Solar Panels, Inverters & Battery Storage in Poole & Dorset",
+    "summary": "Tier 1 solar PV panels and hybrid solar inverters paired with GivEnergy, Fox ESS, and Tesla Powerwall battery storage in Poole & Dorset, backed by MCS (NIC-600637)."
   },
   "solution-ev-charger": {
     "path": "/solutions/ev-charger",
@@ -41,11 +41,11 @@
   },
   "solution-free-cooling": {
     "path": "/solutions/free-cooling",
-    "title": "Free Cooling & Low-Energy HVAC Systems | Sustechs",
-    "description": "Slash server room & commercial chiller electricity by up to 97% with Air-Site DeltaMaster free cooling systems engineered from Poole across Europe.",
-    "keywords": "free cooling HVAC, server room free cooling UK, DeltaMaster free cooling, Air-Site cooling, low energy data centre cooling",
-    "heading": "Free Cooling & Low-Energy Commercial HVAC Systems",
-    "summary": "Direct ambient air economisers and DeltaMaster server-room free cooling units reducing compressor electricity by up to 97%."
+    "title": "Commercial Displacement Free Cooling Units & HVAC | Sustechs",
+    "description": "Slash server room & commercial chiller electricity by up to 97% with Air-Site commercial displacement free cooling units engineered from Poole across Europe.",
+    "keywords": "commercial displacement free cooling units, free cooling HVAC, server room free cooling UK, DeltaMaster free cooling, Air-Site cooling, low energy data centre cooling",
+    "heading": "Free Cooling & Commercial Displacement HVAC Units",
+    "summary": "Commercial displacement free cooling units and DeltaMaster ambient air economisers reducing compressor electricity by up to 97%."
   },
   "solution-energy-assessment": {
     "path": "/solutions/energy-assessment",
@@ -73,11 +73,11 @@
   },
   "solution-heat-pumps": {
     "path": "/solutions/heat-pumps",
-    "title": "Air Source Heat Pumps Poole & Dorset | £7,500 Grant | Sustechs",
-    "description": "MCS-certified air & ground source heat pump installers in Poole & Dorset. Claim the £7,500 UK BUS grant & 0% VAT. Lower heating bills. Book a free survey.",
-    "keywords": "air source heat pump Poole, heat pump installers Dorset, £7500 Boiler Upgrade Scheme Dorset, NIBE Samsung heat pump Poole, ground source heat pump",
-    "heading": "Air & Ground Source Heat Pumps in Poole & Dorset",
-    "summary": "High-efficiency MCS-certified R290 air source and ground source heat pumps eligible for the £7,500 UK Boiler Upgrade Scheme grant and 0% VAT."
+    "title": "Air & Ground Source Heat Pump Installers Dorset | £7,500 Grant",
+    "description": "MCS air source & ground source heat pump installers in Dorset & Poole. Claim £7,500 BUS grant & 0% VAT on borehole or air-source systems. Book a free survey.",
+    "keywords": "air source heat pump installers Dorset, ground source heat pumps Dorset, heat pump installers Poole, £7500 Boiler Upgrade Scheme Dorset, NIBE Samsung heat pump",
+    "heading": "Air & Ground Source Heat Pump Installers in Poole & Dorset",
+    "summary": "High-efficiency MCS-certified R290 air source and closed-loop ground source heat pumps across Dorset & Hampshire eligible for the £7,500 UK BUS grant and 0% VAT."
   },
   "case-studies": {
     "path": "/case-studies",
@@ -217,27 +217,27 @@
   },
   "local-poole": {
     "path": "/solar-panels-poole",
-    "title": "Solar Panels Poole | MCS Battery & EV Installers | Sustechs",
-    "description": "Poole solar panel installers based at 441 Poole Road (BH12). MCS-certified solar PV, GivEnergy & Fox ESS batteries, heat pumps & EV chargers. Free site survey.",
-    "keywords": "solar panels Poole, solar panel installers Poole, Poole solar PV, Sandbanks solar panels, Broadstone battery storage, Branksome solar showroom, Sustechs Poole",
+    "title": "Solar Panels & Battery Storage Installers Poole | Sustechs",
+    "description": "Domestic renewables in Poole: solar panels, solar inverters & battery storage installers at 441 Poole Rd (MCS NIC-600637). 0% VAT & free survey.",
+    "keywords": "solar panels Poole, battery storage Poole, battery storage installers Poole, solar inverters Poole, domestic renewables Poole, Sandbanks solar panels, Sustechs Poole",
     "heading": "Solar Panels & Battery Storage Installers in Poole",
-    "summary": "Headquartered at 441 Poole Road, Branksome (BH12 1DH), Sustechs installs MCS-certified commercial and domestic solar PV, battery backup, and EV chargers across Poole."
+    "summary": "Headquartered at 441 Poole Road, Branksome (BH12 1DH), Sustechs installs domestic renewables in Poole including MCS solar panels, solar inverters, battery storage, and EV chargers."
   },
   "local-bournemouth": {
     "path": "/solar-panels-bournemouth",
-    "title": "Solar Panels Bournemouth & Christchurch | Sustechs",
-    "description": "MCS-certified solar panel & battery installers serving Bournemouth, Westbourne, Southbourne & Christchurch. 0% VAT home PV & commercial systems. Book a survey.",
-    "keywords": "solar panels Bournemouth, solar panel installers Bournemouth, Christchurch solar PV, Southbourne solar panels, battery storage Bournemouth, EV charger Bournemouth",
+    "title": "Solar Panels & Installation Bournemouth | Battery | Sustechs",
+    "description": "MCS solar panel installation in Bournemouth, Christchurch & Southbourne. Tier 1 PV, solar inverters & battery backup at 0% VAT. Book a free local survey.",
+    "keywords": "solar panels Bournemouth, solar panel installation Bournemouth, solar panel installers Bournemouth, Christchurch solar PV, battery storage Bournemouth, EV charger Bournemouth",
     "heading": "Solar Panels & Battery Installers in Bournemouth & Christchurch",
-    "summary": "Turnkey residential and commercial solar PV, GivEnergy & Fox ESS battery backup, LED upgrades, and EV charging across Bournemouth and Christchurch."
+    "summary": "Turnkey residential and commercial solar panel installation in Bournemouth and Christchurch with GivEnergy & Fox ESS battery backup and EV charging."
   },
   "local-dorset": {
     "path": "/solar-panels-dorset",
-    "title": "Solar Panel Installers Dorset | Solar, Battery & Heat Pumps",
-    "description": "Trusted Dorset solar panel, battery storage & heat pump installers (MCS NIC-600637). Serving Wimborne, Verwood, Dorchester, Blandford & Weymouth. Free quote.",
-    "keywords": "solar panel installers Dorset, solar panels Dorset, Wimborne solar PV, Dorchester solar panels, Verwood solar installation, Dorset heat pump £7500 BUS",
+    "title": "Solar Panels & Heat Pump Installers Dorset | £7,500 Grant",
+    "description": "MCS solar panels, air source & ground source heat pump installers in Dorset (NIC-600637). Serving Wimborne, Verwood, Dorchester & Weymouth. Book a survey.",
+    "keywords": "solar panels Dorset, solar panel installers Dorset, air source heat pump installers Dorset, ground source heat pumps Dorset, Wimborne solar PV, Dorchester solar panels",
     "heading": "MCS Solar Panel & Heat Pump Installers Across Dorset",
-    "summary": "County-wide solar PV, battery outage backup, £7,500 BUS air source heat pumps, and commercial renewables engineered from our Poole hub across Dorset."
+    "summary": "County-wide solar panels, battery outage backup, £7,500 BUS air & ground source heat pumps, and commercial renewables engineered across Dorset."
   },
   "local-hampshire": {
     "path": "/solar-panels-hampshire",

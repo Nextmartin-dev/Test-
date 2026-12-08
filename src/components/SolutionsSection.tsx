@@ -83,9 +83,11 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
 
                 <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 [text-wrap:balance]">
                   {focusedSolution.slug === 'solar-and-battery'
-                    ? 'Solar Panels & Battery Storage Systems in Poole & Dorset'
+                    ? 'Solar Panels, Inverters & Battery Storage in Poole & Dorset'
                     : focusedSolution.slug === 'ev-charger'
                     ? 'Commercial & Domestic EV Charger Installation in Poole & Dorset'
+                    : focusedSolution.slug === 'heat-pumps'
+                    ? 'Air & Ground Source Heat Pump Installers in Poole & Dorset'
                     : focusedSolution.title}
                 </h1>
 
